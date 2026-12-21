@@ -509,3 +509,26 @@ figcaption {
         scroll-behavior: auto
     }
 }
+
+/* Desktop hero: ảnh 1/3, chữ 2/3 */
+@media (min-width: 821px) {
+    .ah-pic {
+        width: calc(100% / 3);
+        -webkit-mask-image: linear-gradient(90deg,#000 80%,transparent);
+        mask-image: linear-gradient(90deg,#000 80%,transparent)
+    }
+
+    .ah-shape {
+        clip-path: polygon(33% 100%,62% 0,100% 0,100% 100%)
+    }
+
+    .ah-text {
+        width: calc(200% / 3);
+        padding-left: 40px;
+        padding-right: 5vw
+    }
+}
+@media (min-width: 821px) {
+    .ah-pic picture { display: contents }
+    .ah-pic img { object-position: 50% 100% }
+}
