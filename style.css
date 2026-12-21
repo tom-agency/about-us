@@ -532,3 +532,9 @@ figcaption {
     .ah-pic picture { display: contents }
     .ah-pic img { object-position: 50% 100% }
 }
+
+/* Mobile: ảnh ngắn lại, đẩy nội dung lên */
+@media (max-width: 820px) {
+    .ah-pic { height: 69vw }
+    .ah-pic img { object-position: 50% 94% }
+}
