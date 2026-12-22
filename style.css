@@ -73,7 +73,7 @@ a {
     height: 64px;
     display: grid;
     place-items: center;
-    background: #0F4FBF;
+    background: transparent;
     color: #fff;
     text-decoration: none
 }
