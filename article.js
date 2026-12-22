@@ -12,4 +12,10 @@
     a.innerHTML = '<i aria-hidden="true"></i><span>Watch on YouTube \u2197</span>';
     v.replaceWith(a);
   }
+
+  var top = document.getElementById('to-top');
+  if (top) top.addEventListener('click', function () {
+    var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+  });
 })();
