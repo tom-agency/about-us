@@ -18,4 +18,16 @@
     var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
     scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
   });
+
+  // Căn cạnh phải nút: desktop thẳng với chữ bên phải của hero, mobile thẳng với cạnh phải video
+  function alignTop() {
+    var wrap = document.querySelector('.art-end'), vid = document.querySelector('.ae-video'), txt = document.querySelector('.ah-text');
+    if (!wrap) return;
+    wrap.style.marginRight = '0px';
+    var ref = null;
+    if (innerWidth <= 820) { if (vid) ref = vid.getBoundingClientRect().right; }
+    else if (txt) ref = txt.getBoundingClientRect().right - parseFloat(getComputedStyle(txt).paddingRight);
+    if (ref !== null) wrap.style.marginRight = (wrap.getBoundingClientRect().right - ref) + 'px';
+  }
+  alignTop(); addEventListener('resize', alignTop); addEventListener('load', alignTop);
 })();
