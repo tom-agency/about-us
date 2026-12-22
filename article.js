@@ -19,12 +19,4 @@
     scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
   });
 
-  // Căn cạnh phải nút thẳng với cạnh phải video ("Xem trên YouTube"), cả desktop và mobile
-  function alignTop() {
-    var wrap = document.querySelector('.art-end'), vid = document.querySelector('.ae-video');
-    if (!wrap) return;
-    wrap.style.marginRight = '0px';
-    if (vid) wrap.style.marginRight = (wrap.getBoundingClientRect().right - vid.getBoundingClientRect().right) + 'px';
-  }
-  alignTop(); addEventListener('resize', alignTop); addEventListener('load', alignTop);
 })();

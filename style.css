@@ -539,8 +539,10 @@ figcaption {
     .ah-pic img { object-position: 50% 94% }
 }
 
-/* back to top */
-.art-end { display: flex; justify-content: flex-end; margin-top: 40px }
+/* back to top: cách mép phải 40px, cách đáy trang 44px (mobile 16px / 28px) */
+.art { position: relative; padding-bottom: 44px }
+.art-end { position: absolute; right: 40px; bottom: 44px; margin: 0 }
+@media (max-width: 820px) { .art { padding-bottom: 28px } .art-end { right: 16px; bottom: 28px } }
 .to-top { width: 52px; height: 52px; padding: 0; display: grid; place-items: center; border: 0; border-radius: 50%; background: #2176FF; cursor: pointer; box-shadow: 0 6px 18px rgba(33,118,255,.35); transition: transform .2s, box-shadow .2s }
 .to-top:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(33,118,255,.45) }
 .to-top:focus-visible { outline: 3px solid #FF794D; outline-offset: 3px }
