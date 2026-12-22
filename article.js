@@ -14,6 +14,8 @@
   }
 
   var top = document.getElementById('to-top');
+  function toggleTop() { if (top) top.classList.toggle('show', scrollY > 300); }
+  addEventListener('scroll', toggleTop, { passive: true }); toggleTop();
   if (top) top.addEventListener('click', function () {
     var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
     scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
