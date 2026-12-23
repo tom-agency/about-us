@@ -588,3 +588,9 @@ figcaption {
 /* số chưa chọn: nền trắng, chữ xám */
 .ch-nav a { background: #fff; color: #6B7280; border-color: #E5E7EB; box-shadow: 0 4px 12px rgba(0,0,0,.1) }
 .ch-nav a:hover, .ch-nav a.active { background: #2176FF; border-color: #2176FF; color: #fff }
+
+/* số chưa chọn: viền xanh, nền trắng, chữ xanh */
+.ch-nav a { border-color: #2176FF; color: #2176FF }
+.ch-nav a:hover, .ch-nav a.active { color: #fff }
+/* thanh tiến trình màu xanh */
+#progress { background: #2176FF }
