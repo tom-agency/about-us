@@ -574,3 +574,8 @@ figcaption {
 .ch-nav a { background: rgba(33,118,255,.5); border-color: transparent; color: #0B2E6B; box-shadow: none }
 .ch-nav a:hover, .ch-nav a.active { background: #2176FF; color: #fff }
 @media (max-width: 700px) { .ch-nav { bottom: auto; right: 8px } }
+
+/* mobile: lề trái phải 16px */
+@media (max-width: 820px) {
+  .ah-text, .art { padding-left: 16px; padding-right: 16px }
+}
