@@ -365,10 +365,10 @@ figcaption {
     grid-template-columns: 1fr 2fr;
     gap: 24px;
     align-items: center;
-    width: 832px;
+    width: 950px;   /* đã gồm viền 1px (box-sizing: border-box) */
     max-width: calc(100vw - 48px);
     min-height: 356px;
-    margin: 40px 0 0 calc(50% - min(416px,(100vw - 48px)/2));
+    margin: 40px 0 0 calc(50% - min(475px,(100vw - 48px)/2));
     padding: 22px;
     border: 1px solid #DDE3EA;
     border-radius: 20px
