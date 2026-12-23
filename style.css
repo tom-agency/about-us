@@ -584,3 +584,7 @@ figcaption {
 @media (max-width: 700px) {
   .ch-nav, .ch-nav.show { top: auto; right: auto; left: 50%; width: auto; flex-direction: row; gap: 12px; translate: -50% 0; bottom: calc(max(20px, env(safe-area-inset-bottom) + 12px) + 4px) }
 }
+
+/* số chưa chọn: nền trắng, chữ xám */
+.ch-nav a { background: #fff; color: #6B7280; border-color: #E5E7EB; box-shadow: 0 4px 12px rgba(0,0,0,.1) }
+.ch-nav a:hover, .ch-nav a.active { background: #2176FF; border-color: #2176FF; color: #fff }
