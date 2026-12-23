@@ -568,3 +568,9 @@ figcaption {
 .ch-nav a:focus-visible { outline: 3px solid #FF794D; outline-offset: 3px }
 @media (max-width: 700px) { .ch-nav { right: 16px; width: 46px; bottom: calc(max(20px, env(safe-area-inset-bottom) + 12px) + 56px); gap: 8px } .ch-nav a { width: 38px; height: 38px; font-size: 15px } }
 @media (prefers-reduced-motion: reduce) { .ch-nav { transition: none } }
+
+/* số 1-2-3: căn giữa theo chiều dọc bên phải, nền xanh 50% */
+.ch-nav, .ch-nav.show { top: 50%; bottom: auto; translate: 0 -50% }
+.ch-nav a { background: rgba(33,118,255,.5); border-color: transparent; color: #0B2E6B; box-shadow: none }
+.ch-nav a:hover, .ch-nav a.active { background: #2176FF; color: #fff }
+@media (max-width: 700px) { .ch-nav { bottom: auto; right: 8px } }
