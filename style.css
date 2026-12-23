@@ -359,20 +359,18 @@ figcaption {
     font-weight: 700
 }
 
-/* last card: text 1/3, video 2/3 (1040 x 356) */
+/* last card: text 1/3, video 2/3 */
 .art-expert {
     display: grid;
     grid-template-columns: 1fr 2fr;
     gap: 24px;
     align-items: center;
-    width: 1040px;
-    max-width: calc(100vw - 48px);
+    width: 100%;
     min-height: 356px;
-    margin: 40px 0 0 calc(50% - min(520px, (100vw - 48px) / 2));
+    margin: 40px 0 0;
     padding: 22px;
     border: 1px solid #DDE3EA;
     border-radius: 20px;
-    box-sizing: border-box;
 }
 
 .art-expert h4 {
