@@ -14,7 +14,17 @@
   }
 
   var top = document.getElementById('to-top');
-  function toggleTop() { if (top) top.classList.toggle('show', scrollY > 300); }
+  var nav = document.getElementById('ch-nav'), links = nav ? nav.querySelectorAll('a') : [];
+  function toggleTop() {
+    var show = scrollY > 300, current = null;
+    if (top) top.classList.toggle('show', show);
+    if (nav) nav.classList.toggle('show', show);
+    links.forEach(function (l) { // highlight the chapter being read
+      var sec = document.querySelector(l.getAttribute('href'));
+      if (sec && sec.getBoundingClientRect().top < innerHeight / 2) current = l;
+    });
+    links.forEach(function (l) { l.classList.toggle('active', l === current); });
+  }
   addEventListener('scroll', toggleTop, { passive: true }); toggleTop();
   if (top) top.addEventListener('click', function () {
     var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;

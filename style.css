@@ -554,3 +554,17 @@ figcaption {
 figcaption {
   text-align: center;
 }
+
+/* 4 thẻ số liệu: xanh đậm giống nút cuối bài */
+.art-metrics div { background: #2176FF }
+.art-metrics b, .art-metrics span { color: #fff }
+
+/* nút chuyển mục 1-2-3, nằm trên nút về đầu trang */
+.art-ch[id] { scroll-margin-top: 100px }
+.ch-nav { position: fixed; right: 24px; bottom: 90px; z-index: 40; width: 52px; display: flex; flex-direction: column; align-items: center; gap: 10px; opacity: 0; visibility: hidden; translate: 0 14px; transition: opacity .25s, translate .25s, visibility .25s }
+.ch-nav.show { opacity: 1; visibility: visible; translate: 0 0 }
+.ch-nav a { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; background: #fff; border: 2px solid #2176FF; color: #2176FF; font-weight: 700; font-size: 17px; text-decoration: none; box-shadow: 0 4px 12px rgba(33,118,255,.2) }
+.ch-nav a:hover, .ch-nav a.active { background: #2176FF; color: #fff }
+.ch-nav a:focus-visible { outline: 3px solid #FF794D; outline-offset: 3px }
+@media (max-width: 700px) { .ch-nav { right: 16px; width: 46px; bottom: calc(max(20px, env(safe-area-inset-bottom) + 12px) + 56px); gap: 8px } .ch-nav a { width: 38px; height: 38px; font-size: 15px } }
+@media (prefers-reduced-motion: reduce) { .ch-nav { transition: none } }
