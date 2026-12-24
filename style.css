@@ -615,4 +615,4 @@ figcaption {
 .ae-fig figcaption { text-align: center }
 
 /* đoạn mở đầu: cỡ và màu chữ giống dòng tên Lê Đức Hưng, Journey Designer */
-.art-body p.art-note, .art-body p.art-note strong, .art-body p.art-note em { font-size: 15px; color: #6B7280 }
+.art-body p.art-note, .art-body p.art-note strong, .art-body p.art-note em { font-size: 15px; font-style: italic; color: #6B7280 }
