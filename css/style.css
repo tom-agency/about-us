@@ -630,7 +630,7 @@ figcaption {
 .as-grid h4{margin:0 0 8px;color:#2176FF}
 .as-grid p{margin:0;font-size:15px;color:#4B5563}
 .as-method{margin:22px 0 0!important;font-size:15px;color:#4B5563}
-.ae-role{color:#2176FF!important;font-weight:700;margin-bottom:10px!important}
+.ae-role{font-size:15px!important;color:#6B7280!important;font-weight:400;margin-bottom:10px!important}
 .ae-actions{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px}
 .ae-cta-secondary{background:#fff;color:#2176FF;border:2px solid #2176FF}
 .ae-cta-secondary:hover{background:#EAF2FF}
