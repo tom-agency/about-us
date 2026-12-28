@@ -421,7 +421,7 @@ figcaption {
     color: #0084FF;
     text-decoration: none;
     transition: background .2s ease, color .2s ease, transform .2s ease;
-    border-radius: 12px;
+    border-radius: 16px;
 }
 
 .ae-messenger:hover {
