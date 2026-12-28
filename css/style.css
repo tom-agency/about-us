@@ -416,11 +416,12 @@ figcaption {
     width: 46px;
     height: 46px;
     border: 2px solid #0084FF;
-    border-radius: 50%;
+    
     background: #fff;
     color: #0084FF;
     text-decoration: none;
     transition: background .2s ease, color .2s ease, transform .2s ease;
+    border-radius: 999px;
 }
 
 .ae-messenger:hover {
