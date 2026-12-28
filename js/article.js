@@ -14,10 +14,12 @@
   }
 
   var top = document.getElementById('to-top');
+  var order = document.getElementById('to-order');
   var nav = document.getElementById('ch-nav'), links = nav ? nav.querySelectorAll('a') : [];
   function toggleTop() {
     var show = scrollY > 300, current = null;
     if (top) top.classList.toggle('show', show);
+    if (order) order.classList.toggle('show', show);
     if (nav) nav.classList.toggle('show', show);
     links.forEach(function (l) { // highlight the chapter being read
       var sec = document.querySelector(l.getAttribute('href'));
