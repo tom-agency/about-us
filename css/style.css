@@ -402,39 +402,6 @@ figcaption {
     background: #1A63DB
 }
 
-.ae-actions {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 10px;
-}
-
-.ae-messenger {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 46px;
-    height: 46px;
-    border: 2px solid #0084FF;
-    
-    background: #fff;
-    color: #0084FF;
-    text-decoration: none;
-    transition: background .2s ease, color .2s ease, transform .2s ease;
-    border-radius: 20px;
-}
-
-.ae-messenger:hover {
-    background: #0084FF;
-    color: #fff;
-    transform: translateY(-1px);
-}
-
-.ae-messenger:focus-visible {
-    outline: 3px solid rgba(0, 132, 255, .28);
-    outline-offset: 3px;
-}
-
 .ae-video {
     display: block;
     width: 100%;
