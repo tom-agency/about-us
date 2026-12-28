@@ -620,3 +620,19 @@ figcaption {
 /* nút gửi yêu cầu: giống nút mũi tên, nằm bên trái */
 .to-top.to-order { right: auto; left: 24px }
 @media (max-width: 700px) { .to-top.to-order { left: 16px } }
+
+/* International clients: services + final CTA */
+.art-services{margin:56px 0 0;padding:28px;background:#F7F9FB;border-radius:20px}
+.art-services small{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#2176FF;font-weight:700}
+.art-services h3{margin:28px 0 14px;color:#1F2937}
+.as-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.as-grid div{background:#fff;border:1px solid #DDE3EA;border-radius:16px;padding:18px}
+.as-grid h4{margin:0 0 8px;color:#2176FF}
+.as-grid p{margin:0;font-size:15px;color:#4B5563}
+.as-method{margin:22px 0 0!important;font-size:15px;color:#4B5563}
+.ae-role{color:#2176FF!important;font-weight:700;margin-bottom:10px!important}
+.ae-actions{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px}
+.ae-cta-secondary{background:#fff;color:#2176FF;border:2px solid #2176FF}
+.ae-cta-secondary:hover{background:#EAF2FF}
+.ae-note{font-size:13px!important;line-height:1.5}
+@media(max-width:820px){.as-grid{grid-template-columns:1fr}.art-services{padding:22px}}
