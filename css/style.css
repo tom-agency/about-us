@@ -636,3 +636,11 @@ figcaption {
 .ae-cta-secondary:hover{background:#EAF2FF}
 .ae-note{font-size:13px!important;line-height:1.5}
 @media(max-width:820px){.as-grid{grid-template-columns:1fr}.art-services{padding:22px}}
+
+/* nhãn "Start a Project" cạnh nút máy bay giấy */
+.to-order-label { position: absolute; left: calc(100% + 12px); top: 50%; translate: 0 -50%; padding: 8px 14px; border-radius: 999px; background: #2176FF; color: #fff; font-size: 14px; font-weight: 700; line-height: 1.2; white-space: nowrap; box-shadow: 0 6px 18px rgba(33,118,255,.35); opacity: 0; pointer-events: none; transition: opacity .25s }
+.to-order:hover .to-order-label,
+.to-order:focus-visible .to-order-label,
+.to-order.peek .to-order-label { opacity: 1; pointer-events: auto }
+/* mobile: đặt nhãn phía trên nút để không đè lên các số 1-2-3 */
+@media (max-width: 700px) { .to-order-label { left: 0; top: auto; bottom: calc(100% + 10px); translate: none; font-size: 13px } }
