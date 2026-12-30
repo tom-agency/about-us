@@ -33,4 +33,20 @@
     scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
   });
 
+  // hiện nhãn 5 giây khi nút xuất hiện lúc cuộn xuống
+  var peekTimer, wasShown = false;
+  function peekOrder() {
+    if (!order) return;
+    var shown = order.classList.contains('show');
+    if (shown && !wasShown) {
+      order.classList.add('peek');
+      clearTimeout(peekTimer);
+      peekTimer = setTimeout(function () { order.classList.remove('peek'); }, 5000);
+    }
+    if (!shown) order.classList.remove('peek');
+    wasShown = shown;
+  }
+  addEventListener('scroll', peekOrder, { passive: true });
+  peekOrder();
+
 })();
