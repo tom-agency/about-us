@@ -31,7 +31,7 @@ const TEXT = [
   // ===== 3. SỐ LIỆU =====
   ['Years shaping~', 'Năm định hình sản phẩm và hành trình'],
   ['+22.9%', '+22,9%'],
-  ['Digital products led at FPT', 'Sản phẩm số từng phụ trách tại FPT'],
+  ['Digital products led at FPT', 'Sản phẩm số phụ trách tại FPT'],
   ['Production time thanks~', 'Thời gian thiết kế nhờ Design System'],
   ['FnB customer growth~', 'Góp phần tăng khách hàng F&B tại KiotViet'],
 
@@ -53,7 +53,7 @@ const TEXT = [
   ['Enterprise Design System', 'Design System cho doanh nghiệp'],
   ['FPT: Building the rails~', 'FPT: Một nền tảng chung cho mọi hành trình'],
   ['One design language, a~', '20 người, 13 sản phẩm, cùng nói một ngôn ngữ thiết kế'],
-  ['Reduced discovery effort~', 'Nhờ xây dựng Design System và chuẩn hóa quy trình nghiên cứu, thiết kế, đội ngũ giảm được 30% công sức khảo sát và 50% thời gian bàn giao.'],
+  ['Reduced discovery effort~', 'Nhờ xây dựng Design System và chuẩn hóa quy trình nghiên cứu, thiết kế. Đội Product giảm được 30% công sức khảo sát và 50% thời gian bàn giao.'],
   ['FPT Innovation Award~', 'Giải thưởng Sáng tạo FPT: Quy trình thiết kế sản phẩm và Design System'],
   ['Scaled the design team~', 'Phát triển team lên 20 designer, xây dựng tiêu chuẩn thiết kế, lộ trình nghề nghiệp và chương trình mentoring.'],
   ['Recognition from~', 'Ghi nhận từ đồng nghiệp và chứng nhận của FPT'],
@@ -80,8 +80,8 @@ const TEXT = [
   ['Ongoing journey~', 'Đồng hành dài hạn cùng đội sản phẩm, dẫn dắt chiến lược và thiết kế hành trình.'],
   ['Listen', 'Lắng nghe'],
   ['(VoC) →', '(VoC) →'],
-  ['Map', 'Map'],
-  ['(end-to-end journey) →', '(hành trình end-to-end) →'],
+  ['Map', 'Vẽ bản đồ hành trình'],
+  ['(end-to-end journey) →', '(end-to-end) →'],
   ['Fix', 'Khắc phục'],
   ['(touchpoint redesign) →', '(thiết kế lại điểm chạm) →'],
   ['Measure', 'Đo lường'],
