@@ -10,7 +10,7 @@ const TEXT = [
   // ===== 1. ĐẦU TRANG =====
   ['Expert Profile', 'Hồ sơ chuyên gia'],
   ['Customers don\'t remember~', 'Khách hàng không nhớ màn hình. Họ nhớ hành trình.'],
-  ['I have over 10 years~', 'Tôi có hơn 10 năm thiết kế hành trình khách hàng toàn trình. Tôi đã rút gọn luồng chuyển tiền Napas của LPBank từ 5 còn 3 bước, giảm 30% công sức khảo sát và 50% thời gian bàn giao tại FPT, góp phần tăng 22,9% khách hàng FnB KiotViet với CSAT 80% tại Citigo.'],
+  ['I have over 10 years~', 'Tôi có hơn 10 năm kinh nghiệm thiết kế hành trình khách hàng end-to-end. Tôi đã thiết kế lại luồng chuyển khoản Napas của LPBank từ 5 bước xuống còn 3, xây dựng design system tại FPT giúp giảm 30% công sức discovery và 50% thời gian delivery, đồng thời thúc đẩy tăng trưởng 22,9% khách hàng cho KiotViet FnB với 80% CSAT.'],
 
   // ===== 2. BÀI VIẾT =====
   ['By the Customer Journey Desk~', 'Chuyên mục Hành trình khách hàng • 1 phút đọc'],
