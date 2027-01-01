@@ -31,7 +31,7 @@ const TEXT = [
   // ===== 3. SỐ LIỆU =====
   ['Years shaping~', 'Năm định hình sản phẩm và hành trình'],
   ['+22.9%', '+22,9%'],
-  ['Digital products led at FPT', 'Sản phẩm số phụ trách tại FPT'],
+  ['Digital products led at FPT', 'Sản phẩm số tại FPT'],
   ['Production time thanks~', 'Thời gian thiết kế nhờ Design System'],
   ['FnB customer growth~', 'Góp phần tăng khách hàng F&B tại KiotViet'],
 
@@ -73,7 +73,7 @@ const TEXT = [
   [', mapping the full~', ', vẽ toàn bộ hành trình, rồi thiết kế lại những khoảnh khắc quyết định khách ở hay đi.'],
   ['How we can work together', 'Chúng ta có thể hợp tác thế nào'],
   ['Journey Audit', 'Journey Audit'],
-  ['Find the leaks~', 'Tìm điểm nghẽn ở các bước đăng ký, kích hoạt và giữ chân khách, kèm thứ tự ưu tiên khắc phục.'],
+  ['Find the leaks~', 'Tìm điểm nghẽn trong onboarding, activation và retention, kèm danh sách khắc phục theo mức ưu tiên.'],
   ['Product Discovery Sprint', 'Product Discovery Sprint'],
   ['VoC, journey mapping~', 'VoC, bản đồ hành trình và lộ trình ưu tiên trong 2–3 tuần.'],
   ['Fractional Journey Lead', 'Fractional Journey Lead'],
