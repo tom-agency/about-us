@@ -146,7 +146,6 @@ document.head.insertAdjacentHTML('beforeend', '<style>' +
   '.lg img{width:28px;height:19px;object-fit:cover;border-radius:3px;display:block;box-shadow:0 0 0 1px #0002}' +
   '.m-top .lg{margin-left:auto}' +
   'html[lang=vi] body *{font-family:Arial,Helvetica,sans-serif!important}' +
-  'html[lang=vi] h1{font-size:clamp(22px,6.4vw,34px)!important}' +
   '</style>');
 
 /* Đặt cờ ngay trước icon bên phải */
